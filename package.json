@@ -17,7 +17,8 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^9.0.0",
     "@mui/material": "^9.0.0",
-    "axios": "1.18.0",
+    "@okta/okta-auth-js": "^8.0.1",
+    "axios": "^1.22.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
